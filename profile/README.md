@@ -1,24 +1,20 @@
 # SHDR Group
 
-**SHDR** — O'zbekistonda ehtiyot qismlar va asboblar savdosi bilan shug'ullanadigan korxona: benzopila, trimmer, elektr asboblar va ularning ehtiyot qismlari. Filiallarimiz Toshkent, Qo'qon, Andijon, Samarqand va Namanganda.
+**SHDR** is a spare-parts and tools trading company in Uzbekistan: chainsaws, trimmers, power tools and their spare parts. Our branches are in Tashkent, Kokand, Andijan, Samarkand and Namangan.
 
-Kundalik ishimizni yengillashtirish uchun o'zimizga dasturlar yasaymiz. Boshqalarga ham foydasi tegadiganlarini shu yerda **bepul va ochiq** ulashamiz.
+We build software for our own daily work. The pieces that may be useful to others are shared here — **free and open source**.
 
-## Ochiq loyihalarimiz
+## Open projects
 
-| Loyiha | Nima |
+| Project | What it is |
 |---|---|
-| [tez-yozish](https://github.com/shdr-group/tez-yozish) | O'zbek lotin yozuvida o'n barmoqda, klaviaturaga qaramasdan yozishni o'yin bilan o'rgatadigan trenajyor |
-| [claude-skilllar](https://github.com/shdr-group/claude-skilllar) | O'zbekcha Claude Code skill'lari: chizib tushuntirish, rasmli qo'llanma, tizim sxemasi |
-| [sanoqchi-bot](https://github.com/shdr-group/sanoqchi-bot) | Telegram guruhi uchun bot: guruhga kim nechta odam qo'shganini sanaydi va a'zolar tashlagan reklamani o'chiradi |
+| [tez-yozish](https://github.com/shdr-group/tez-yozish) | A game-based touch-typing trainer for the Uzbek Latin alphabet |
+| [claude-skilllar](https://github.com/shdr-group/claude-skilllar) | Claude Code skills in Uzbek: explain-with-a-drawing, illustrated guides, system diagrams |
+| [sanoqchi-bot](https://github.com/shdr-group/sanoqchi-bot) | A Telegram group bot that counts who invited how many members and deletes ads |
 
-Yangi loyihalar qo'shilib boradi.
+More projects will be added over time.
 
-## Aloqa
+## Contact
 
-- Sayt: [shdr.uz](https://shdr.uz)
-- Taklif va xatolar: tegishli loyihaning «Issues» bo'limiga yozing.
-
----
-
-**SHDR** is a spare-parts and tools trading company in Uzbekistan. We build software for our own daily work and share the pieces that may be useful to others — free and open source.
+- Website: [shdr.uz](https://shdr.uz)
+- Suggestions and bug reports: please use the "Issues" section of the relevant project.
