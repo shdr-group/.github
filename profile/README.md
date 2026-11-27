@@ -9,7 +9,7 @@ We build software for our own daily work. The pieces that may be useful to other
 | Project | What it is |
 |---|---|
 | [tez-yozish](https://github.com/shdr-group/tez-yozish) | A game-based touch-typing trainer for the Uzbek Latin alphabet |
-| [claude-skilllar](https://github.com/shdr-group/claude-skilllar) | Claude Code skills in Uzbek: explain-with-a-drawing, illustrated guides, system diagrams |
+| [claude-skills](https://github.com/shdr-group/claude-skills) | Claude Code skills that explain things as pictures: hand-drawn explainer, illustrated guide, system diagram |
 | [sanoqchi-bot](https://github.com/shdr-group/sanoqchi-bot) | A Telegram group bot that counts who invited how many members and deletes ads |
 
 More projects will be added over time.
