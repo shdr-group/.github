@@ -9,6 +9,7 @@ Kundalik ishimizni yengillashtirish uchun o'zimizga dasturlar yasaymiz. Boshqala
 | Loyiha | Nima |
 |---|---|
 | [tez-yozish](https://github.com/shdr-group/tez-yozish) | O'zbek lotin yozuvida o'n barmoqda, klaviaturaga qaramasdan yozishni o'yin bilan o'rgatadigan trenajyor |
+| [claude-skilllar](https://github.com/shdr-group/claude-skilllar) | O'zbekcha Claude Code skill'lari: chizib tushuntirish, rasmli qo'llanma, tizim sxemasi |
 
 Yangi loyihalar qo'shilib boradi.
 
